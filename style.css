@@ -1,0 +1,9 @@
+body{font:17px/1.6 system-ui,-apple-system,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#1b1f2a}
+a{color:#0b6e4f}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e3e6ee;padding-bottom:14px;margin-bottom:28px}
+header strong{font-size:20px}
+nav a{margin-left:16px}
+.yt{display:inline-flex;align-items:center;gap:8px;background:#fff4f4;border:1px solid #f3c2c2;border-radius:10px;padding:10px 14px;margin:18px 0}
+.yt .play{display:inline-block;width:0;height:0;border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:2px}
+.yt .badge{display:inline-flex;align-items:center;justify-content:center;width:30px;height:21px;background:#ff0000;border-radius:6px}
+footer{margin-top:40px;border-top:1px solid #e3e6ee;padding-top:14px;font-size:15px;color:#5f677d}
